@@ -1,0 +1,88 @@
+[user]
+    name = spacer-man
+    email = 138325192+spacer-man@users.noreply.github.com
+    ; signingkey = YOUR_GPG_KEY_ID # Укажите ваш ключ, если используете GPG-подпись
+
+[core]
+    compression = 9              # Максимальное сжатие для ускорения сети и экономии места
+    whitespace = error           # Предупреждать о лишних пробелах в конце строк
+    preloadindex = true          # Ускоряет выполнение операций с индексом
+
+[advice]
+    # Отключение надоедливых подсказок от Git
+    addEmptyPathspec = false
+    pushNonFastForward = false
+    statusHints = false
+
+[init]
+    defaultBranch = dev          # Имя ветки по умолчанию при `git init`
+
+[status]
+    branch = true                # Показывать текущую ветку
+    showStash = true             # Показывать информацию о stash
+    showUntrackedFiles = all     # Показывать все неотслеживаемые файлы поодиночке
+
+[diff]
+    context = 3                  # Сокращает количество контекстных строк вокруг изменений
+    renames = copies             # Детектирует переименования и копирования файлов
+    interHunkContext = 10        # Объединяет близкие куски кода
+
+[push]
+    autoSetupRemote = true       # Автоматически привязывать удаленную ветку
+    default = current            # Пушить только текущую ветку
+    followTags = true            # Автоматически отправлять теги при пуше
+
+[pull]
+    default = current            # Подтягивать только текущую ветку
+    rebase = true                # Использовать rebase вместо merge при pull
+
+[rebase]
+    autoStash = true             # Автоматически сохранять несохраненные изменения в stash перед rebase
+    missingCommitsCheck = warn   # Предупреждать, если случайно выкинули коммит при интерактивном rebase
+
+[interactive]
+    diffFilter = diff-so-fancy --patch  # Подсветка для git add -p
+    singleKey = true                    # Нажатие y/n без подтверждения Enter
+
+[log]
+    abbrevCommit = true          # Сокращать хэши коммитов
+    graphColors = blue, green, yellow, magenta, cyan
+
+[color "branch"]
+    current = green bold
+    local = normal
+    remote = red
+
+[branch]
+    sort = -committerdate        # Сортировать ветки по дате последнего коммита
+
+[tag]
+    sort = -taggerdate           # Сортировать теги по дате
+
+[pager]
+    branch = false               # Не открывать пейджер для просмотра веток
+    tag = false                  # Не открывать пейджер для просмотра тегов
+    diff = diff-so-fancy         # Использовать diff-so-fancy для отображения diff
+
+[diff-so-fancy]
+    markEmptyLines = false
+
+[color "diff"]
+    meta = yellow bold
+    frag = magenta bold
+    commit = yellow bold
+    old = red bold
+    new = green bold
+    whitespace = red reverse
+
+[commit]
+    verbose = true               # Включать диффы в окно редактора при написании коммита
+    template = ~/.config/git/commit-template  # Шаблон для коммит-сообщений
+    gpgsign = false              # Подписывать коммиты с помощью GPG
+
+# Сокращения длинных URL для клонирования
+[url "git@github.com:spacer-man/"]
+    insteadOf = sm:
+
+[url "git@github.com:"]
+    insteadOf = gh:

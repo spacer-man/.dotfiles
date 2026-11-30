@@ -105,7 +105,5 @@ end
 # Theme
 theme_gruvbox dark hard
 
-export OLLAMA_API_KEY="ollama_api_key"
-
 # Added by Antigravity CLI installer
 set -gx PATH "/home/spacer/.local/bin" $PATH

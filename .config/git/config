@@ -86,3 +86,9 @@
 
 [url "git@github.com:"]
     insteadOf = gh:
+
+[credential]
+	helper = store
+
+[http "https://gitlab.ugatu.su"]
+	proactiveAuth = basic
